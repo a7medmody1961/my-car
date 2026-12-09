@@ -1,0 +1,21 @@
+{
+  "name": "عربيتنا - إدارة ومتابعة السيارات",
+  "short_name": "عربيتنا",
+  "description": "نظام ذكي لإدارة مصاريف السيارات، العداد، البنزين، الصيانة، والتنبيهات الدورية",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#080c14",
+  "theme_color": "#10b981",
+  "icons": [
+  {
+    "src": "./logo.png",
+    "sizes": "512x512",
+    "type": "image/png",
+    "purpose": "any maskable"
+  }
+]
+}
